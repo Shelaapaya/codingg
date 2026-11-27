@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Katalog — Folorra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="pita-atas">
+      <p class="teks-pita">
+        Gratis Ongkir Se-Indonesia Min. Belanja Rp150.000
+        <span class="pemisah-pita">•</span>
+        Est. 2026 Beauty in One Place
+      </p>
+    </div>
+
+    <div class="header-utama">
+      <div class="grup-kiri-header">
+        <a class="logo-brand" href="beranda.html">
+          <img alt="Folorra Brand Logo" class="logo-gambar"
+            src="/images/WhatsApp Image 2026-11-27 at 8.32.20 PM.jpeg" />
+          <div class="teks-logo">
+            <span class="nama-brand">FOLORRA</span>
+            <span class="label-est">Est. 2026</span>
+          </div>
+        </a>
+
+        <nav class="navigasi-utama">
+          <a class="tautan-nav" href="beranda.html">Beranda</a>
+          <a class="tautan-nav" href="tentang-kami.html">Tentang Kami</a>
+          <a class="tautan-nav aktif" href="katalog.html">Katalog</a>
+          <a class="tautan-nav" href="twin-date-sale.html">
+            Twin Date Sale
+            <span class="label-hot">Hot</span>
+          </a>
+          <a class="tautan-nav" href="event-dan-pop-up.html">Event &amp; Pop-Up</a>
+        </nav>
+      </div>
+
+      <div class="grup-kanan-header">
+        <button aria-label="Pencarian Produk" class="tombol-ikon" type="button">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <a aria-label="Wishlist" class="tombol-ikon posisi-relatif" href="wishlist.html">
+          <span class="material-symbols-outlined">favorite</span>
+          <span class="badge-angka">2</span>
+        </a>
+        <a aria-label="Keranjang" class="tombol-ikon posisi-relatif" href="keranjang-belanja.html">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span class="badge-angka">3</span>
+        </a>
+        <div class="garis-pemisah-vertikal"></div>
+        <div class="grup-profil">
+          <div class="teks-profil">
+            <p class="label-pelanggan">Pelanggan</p>
+            <p class="nama-pelanggan">Hi, Pelanggan</p>
+          </div>
+          <img alt="Profile" class="foto-profil"
+            src="/images/WhatsApp Image 2026-11-27 at 8.32.20 PM.jpeg" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main class="konten-utama">
+
+    <!-- Header Katalog -->
+    <section class="header-katalog">
+      <div class="isi-header-katalog">
+        <div class="teks-header-katalog">
+          <div class="baris-overline-katalog">
+            <span class="titik-overline"></span>
+            <span class="overline-katalog">Koleksi Kurasi 2026</span>
+          </div>
+          <h1 class="judul-katalog">Katalog Perawatan Lengkap</h1>
+          <p class="deskripsi-katalog">
+            Eksplorasi formula dermatologis bermutu tinggi yang memadukan kemurnian
+            ekstrak botani Nusantara dan bahan aktif teruji klinis.
+          </p>
+        </div>
+
+        <div class="badge-jumlah-produk">
+          <span class="material-symbols-outlined ikon-badge-produk">inventory_2</span>
+          <div class="teks-badge-produk">
+            <span class="judul-badge-produk">Menampilkan 48 produk pilihan</span>
+            <span class="sub-badge-produk">Stok terverifikasi BPOM &amp; Halal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar Sticky -->
+    <div class="filter-bar-katalog">
+      <div class="isi-filter-bar">
+        <!-- Kategori & Sort -->
+        <div class="baris-kategori-sort">
+          <div class="grup-tombol-kategori">
+            <button class="tombol-kategori aktif" type="button">Semua Produk</button>
+            <button class="tombol-kategori" type="button">Skincare</button>
+            <button class="tombol-kategori" type="button">Hair Care</button>
+            <button class="tombol-kategori" type="button">Body Care</button>
+            <button class="tombol-kategori" type="button">Makeup</button>
+          </div>
+          <div class="grup-sort">
+            <span class="label-sort">Urutkan:</span>
+            <select class="select-sort">
+              <option>Paling Populer</option>
+              <option>Terbaru</option>
+              <option>Harga Terendah</option>
+              <option>Harga Tertinggi</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Pencarian & Filter Cepat -->
+        <div class="grid-pencarian-filter">
+          <div class="grup-pencarian-produk">
+            <span class="material-symbols-outlined ikon-pencarian">search</span>
+            <input class="input-pencarian-produk" type="text"
+              placeholder="Cari nama produk, kandungan (Niacinamide, Ceramide), atau masalah kulit..." />
+          </div>
+          <div class="grup-filter-cepat">
+            <div class="label-filter-cepat">
+              <span class="material-symbols-outlined ikon-tune">tune</span>
+              <span>Filter Cepat:</span>
+            </div>
+            <span class="tautan-reset-filter">Reset Semua</span>
+          </div>
+        </div>
+
+        <!-- Chips Filter -->
+        <div class="baris-chips-filter">
+          <button class="chip-filter aktif" type="button">
+            Acne &amp; Blemish
+            <span class="material-symbols-outlined ikon-chip-cek">check</span>
+          </button>
+          <button class="chip-filter" type="button">Hydrating &amp; Barrier</button>
+          <button class="chip-filter" type="button">Anti-Aging</button>
+          <button class="chip-filter" type="button">Hair Loss &amp; Scalp</button>
+          <button class="chip-filter" type="button">Brightening</button>
+          <button class="chip-filter" type="button">Sensitive Skin</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section Bundling Hemat -->
+    <section class="bagian-bundling">
+      <div class="kotak-bundling">
+        <div class="header-bundling">
+          <div class="teks-header-bundling">
+            <div class="baris-overline-bundling">
+              <span class="material-symbols-outlined ikon-overline-bundling">auto_awesome</span>
+              <span class="overline-bundling">Kurasi Khusus Editor</span>
+            </div>
+            <h2 class="judul-bundling">Paket Bundling Hemat — Head to Toe Regimen</h2>
+            <p class="deskripsi-bundling">Kombinasi formulasi sinergis dengan potongan harga hingga 30%</p>
+          </div>
+          <a class="tautan-lihat-semua" href="#">
+            Lihat Semua Bundling
+            <span class="material-symbols-outlined ikon-kecil">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid-kartu-bundling">
+          <!-- Bundle 1 -->
+          <div class="kartu-bundling">
+            <div class="isi-kartu-bundling">
+              <div class="gambar-bundling">
+                <img class="gambar-produk-bundling" alt="Paket Glow Head-to-Toe Routine Bundle"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwhMt43TAT6nt2g651NYu4I8LxDd8vqxbC8DXMdsppUfro2NKClYwZHTamuVXIBlhPQ-NY5QQnyifN_ND8WrJmPO9Ta4fd5_SNyCbWeK8ELtlI00TRq8wDUcXRkeBESd65qFSgjXgGIhBvD8tpZttGJG2Y74-2nfS7pB154E1IBfrHtUlpJQ10WfeSswo2Cw5L96ilIkB1NDMxMWq0Jut0O2tieucTAk2IpR_SVa4HrnrTLD_YAzTyoA" />
+                <span class="badge-diskon-utama">Hemat 30%</span>
+              </div>
+              <div class="info-kartu-bundling">
+                <span class="kategori-bundling">Head to Toe Edition</span>
+                <h3 class="nama-bundling">Glow Head-to-Toe Routine Bundle</h3>
+                <p class="deskripsi-bundling-produk">
+                  Facial Wash 100ml + Scalp Hair Oil 50ml + Ceramide Body Lotion 200ml.
+                </p>
+              </div>
+            </div>
+            <div class="footer-kartu-bundling">
+              <div class="blok-harga-bundling">
+                <span class="harga-coret">Rp412.000</span>
+                <span class="harga-bundling">Rp289.000</span>
+              </div>
+              <button class="tombol-klaim-paket" type="button">Klaim Paket</button>
+            </div>
+          </div>
+
+          <!-- Bundle 2 -->
+          <div class="kartu-bundling">
+            <div class="isi-kartu-bundling">
+              <div class="gambar-bundling">
+                <img class="gambar-produk-bundling" alt="Paket Acne Defense Trio"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcPY4YwolMNlZTkZc7evBzBCChwOAuIsRMAeDzYlpCjLNKVv9IVYVT7sAcruvRfQsbLMsiqIwWR4POZetj6BbW8hyM59wg57_YKEK4wkU2VpGtIm7bjyST_ddDGAyv9LpD1SvnRP2sW86l4un6Xv2fRj2rG_Jia_IrPU-Jf78ORW1cicB4EJu58t80YZYqIvqqMSNz8gXzzhbS8525fx_WcIqrNyYbYjUWev3GuEtNkms9xBEK2HcLFg" />
+                <span class="badge-diskon-sekunder">Hemat 25%</span>
+              </div>
+              <div class="info-kartu-bundling">
+                <span class="kategori-bundling">Blemish Rescue</span>
+                <h3 class="nama-bundling">Acne Defense Trio</h3>
+                <p class="deskripsi-bundling-produk">
+                  Salicylic Cleanser 120ml + Barrier Recovery Gel 50g + Calming Toner 150ml.
+                </p>
+              </div>
+            </div>
+            <div class="footer-kartu-bundling">
+              <div class="blok-harga-bundling">
+                <span class="harga-coret">Rp292.000</span>
+                <span class="harga-bundling">Rp219.000</span>
+              </div>
+              <button class="tombol-klaim-paket" type="button">Klaim Paket</button>
+            </div>
+          </div>
+
+          <!-- Bundle 3 -->
+          <div class="kartu-bundling">
+            <div class="isi-kartu-bundling">
+              <div class="gambar-bundling">
+                <img class="gambar-produk-bundling" alt="Paket Weekend Pamper Glow Set"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAdQIg5ic8ER1kYjYa1AuWY53zu-TnGbf-Rj7kuVsMiMggJJCpO3R5XJscZ27c0Ts9EGuLw6b6JK_AwWBTs238lgRdvbZ9x3UvOB072UMPKbSxii0wO1LzVDphi0j4G35b-w_J9riKEY2-3Yx7dsxIvQOjtD75b26JfVvnr4eZxDKub0Ir7tqBoki66N-jK0XDTzzvAT3O8ZkuvXQawkmHv0GpfbnzApA8ujz5LBXeubXy5pespeCw0A" />
+                <span class="badge-diskon-utama">Hemat 28%</span>
+              </div>
+              <div class="info-kartu-bundling">
+                <span class="kategori-bundling">Weekly Reset</span>
+                <h3 class="nama-bundling">Weekend Pamper Glow Set</h3>
+                <p class="deskripsi-bundling-produk">
+                  Sea Salt Scalp Scrub 150g + Purifying Clay Mask 80g + Rose Body Cream 200g.
+                </p>
+              </div>
+            </div>
+            <div class="footer-kartu-bundling">
+              <div class="blok-harga-bundling">
+                <span class="harga-coret">Rp359.000</span>
+                <span class="harga-bundling">Rp259.000</span>
+              </div>
+              <button class="tombol-klaim-paket" type="button">Klaim Paket</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Daftar Produk -->
+    <section class="bagian-daftar-produk">
+      <div class="header-daftar-produk">
+        <div>
+          <h2 class="judul-daftar-produk">Daftar Produk Unggulan</h2>
+          <p class="deskripsi-daftar-produk">Diformulasikan tanpa paraben, sulfat, maupun pewangi buatan berlebih.</p>
+        </div>
+        <div class="grup-toggle-tampilan">
+          <span class="label-tampilan">Tampilan:</span>
+          <button class="tombol-tampilan aktif" type="button">
+            <span class="material-symbols-outlined">grid_view</span>
+          </button>
+          <button class="tombol-tampilan" type="button">
+            <span class="material-symbols-outlined">view_list</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid-produk-katalog">
+
+        <!-- Produk 1 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Botanical Radiance C-Barrier Elixir"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6j3cb0mHD6um9rcdK2wlrCzlQi1htQXZlMqfny-8p0G7dP5gatOoC5uiR5uspCcdPZZKjohXhXyZs_Zma1M8g05-NWks-PLEeVnA2wEbjaWM_3n7jXV60v6ZWMtU-SHq1mkS9EVQjJsSYBI7ZXHzY5BSVWtm0v_RboNkz00knT2i-Kc1So4dbxgQs6Fva1FTqPy7m6-wlXku_RrFzsl7MrK4XiySnt-kwguQlwYYJMAUgIm3eza3NzA" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk">Bestseller</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button"
+                onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Serum Wajah</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">4.9</span>
+                <span class="jumlah-ulasan">(1.2k)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Botanical Radiance C-Barrier Elixir</h3>
+            <p class="deskripsi-produk-katalog">
+              Kombinasi 10% Ethyl Ascorbic Acid, Ceramide NP, dan Centella Asiatica dari Bandung.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp168.000</span>
+              <span class="harga-produk-coret">Rp210.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Calming Oat Low-pH Cleanser"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXU83f2lCLRYP23DQn8xWAeO7SW9-_A3ri_zSmkVAhy4Jf83Zk7mf6x2S3u7bYaUlKLMmxRnZtG5fxYWGKW_YFoCF1fs8m-8xTIzayZfa0ipytyVDMW3zileBir3mGuqr6kZUMPZse4lak4DWPPSSN-FJZTGNIJ9KwvULtNdGokybc-QrGHSYiLI_wClaxOSf0YFIlBqfx7uUpJJ08Bx9kZvvvCR8OYoiXoQrnL6WLMs8b1cU5sg0QTQ" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk-varian">Pilihan Dermatologis</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button" onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Pembersih Wajah</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">4.8</span>
+                <span class="jumlah-ulasan">(890)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Calming Oat Low-pH Cleanser</h3>
+            <p class="deskripsi-produk-katalog">
+              Formula gel lembut dengan pH 5.5, ekstrak koloid oat, dan panthenol untuk kulit sensitif.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp98.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Rosemary & Biotin Root Density Drops"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOQU61nBlQoW0q20AD67v5h3Xzogw9F9FSY_Eh4mR-6YX4BeefT16iYq1CX6sHClvs1ZOH0KBoNHJo-gl_o7lCt55bzfaABaJCTiQP1yy_gvk_whOHbwgPaRCQ-_1k5mWkCgcMATsbLb3ogdZ-rJtJvlRRnwvKvoEaOxs0YxAp7rn5bAhciRHoRBZ4s35JYshbxpRL3GLbV-tjfxUEF1DOAejv0ecraRqJN85nMpkscdNkq0I0YETNGQ" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk">Baru</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button" onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Perawatan Kulit Kepala</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">4.9</span>
+                <span class="jumlah-ulasan">(415)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Rosemary &amp; Biotin Root Density Drops</h3>
+            <p class="deskripsi-produk-katalog">
+              Membantu merangsang sirkulasi mikrovaskular kulit kepala dan memperkuat akar rambut tipis.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp142.000</span>
+              <span class="harga-produk-coret">Rp175.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Sandalwood Barrier Nourish Cream"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAErfziyjqVNVHjQIDLVuuCxxWzPCUZKmBxbbSZlvyGrVTbeBE5I3QX_deOumirL-98OvpSPzTNiSl8Mj0SOOv-XYgEH7w2oUdQ5QtIVJxqZEJezzl_K-MECzp-wWhKZU2aCadpvwN8QZfbo3vArxqqAeP8JwwzbFyd5hXgkUqVRh0auic5gqaTiR_g9reR1tDLfIw9HYLqRFzRYeTZlLkChIe1eVUQ_rmDVrC8LHfuYTDCcv04n6xWtw" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk">Bestseller</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button" onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Body Care</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">4.9</span>
+                <span class="jumlah-ulasan">(2.1k)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Sandalwood Barrier Nourish Cream</h3>
+            <p class="deskripsi-produk-katalog">
+              Lotion tubuh pelembap intensif 48 jam dengan ekstrak kayu cendana murni dan shea butter.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp129.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Dewy Petal Tint & Cheek Glaze"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBws6JS7MaN2ZOAXmwCtCaIV8T2gsU8bYZTFN2Anneyj6PZ9mmRKXyuMBGeFpSIJaxJfiVZixlFFGXh2TqaEl3vl-YPHgyZL2btnaRbfqUyTX8ORlAKq848nqHC7Rb7bQY8XuH3ah8gVgGaUXb8hfBg3rkpZWWGgS9LsIkoJGTd7kXLCVvazNqRmMc--8dt5SWduuyGoLjmhOcCWMoN8bUOGYiSa8hSr4zC2WutWL9OVy8wp-ikVc3MGw" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk">Baru</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button" onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Bibir &amp; Pipi</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">4.8</span>
+                <span class="jumlah-ulasan">(640)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Dewy Petal Tint &amp; Cheek Glaze</h3>
+            <p class="deskripsi-produk-katalog">
+              Pewarna bibir multifungsi dengan minyak jojoba dan squalane vegan untuk rona berkilau alami.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp115.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 6 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Invisible Shield Sun Fluid SPF 50+"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5iy8a9YcC3gECGkxyg03qwuE0jwAMW0wzRzFDoWahh0sZ4258AgqOq6BZw_9HryQyVYq9AVbE9Y-LXIlQRFvzGRvftrSmTN9hz_Lq0ZB10VDd5pxAJ6pJj13dJm38B9R0jnjlLl1mjcruq0G-rd7zLJFKkHAw5Ze3r4D8LDA0UJ15xOhe-xx2YpNVxxvqPAchN50squAXobgu8MM4zsqkGBDcUTbwDRgN8dak89FoC31S5piRmPE59g" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk-varian">Pilihan Dermatologis</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button" onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Tabir Surya</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">5.0</span>
+                <span class="jumlah-ulasan">(3.4k)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Invisible Shield Sun Fluid SPF 50+</h3>
+            <p class="deskripsi-produk-katalog">
+              Tekstur seringan air tanpa whitecast, diformulasikan khusus iklim tropis lembap Indonesia.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp135.000</span>
+              <span class="harga-produk-coret">Rp159.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 7 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Overnight Bakuchiol Renewal Balm"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEP3TpQVImcp5o_pXUej98gb9jbZLdxQLGo16s1mwCIzekc6Iv4vAg3dJNG3N0HxJhENFfpu6BkuXWrEXeMkGeW01Ux9n7OhuqnC6ofMhPCl_mrmCxW0CZ0v42U3531FlXVfykqiCHZavXTbQeqEZ2bF_z3nsZutHLWzLqqAVkyQbHb8e6YqPOaUlxKYkfqWxFR698fWvDOlhPm4LmY6BpqdAKMwBXdNm-l-a0dxnnHONN7Qw_jRov0w" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk">Bestseller</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button" onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Krim Malam</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">4.9</span>
+                <span class="jumlah-ulasan">(780)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Overnight Bakuchiol Renewal Balm</h3>
+            <p class="deskripsi-produk-katalog">
+              Alternatif retinol berbasis tumbuhan yang lembut bagi kulit rentan iritasi dan ibu menyusui.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp185.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 8 -->
+        <div class="kartu-produk-katalog">
+          <div class="gambar-produk-katalog">
+            <img class="gambar-produk-utama" alt="Keratin Infused Deep Scalp Mask"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdkOVWMYrkec7L6SgkvaCKxO4T3puhbvaTik7m3U2GJ6gp5dWd9_zGrBuQN1EcfUJ6uhbSU_jxyuSdhzcfkBrM4mkTO1OV9DWYKFpatCGqYki5p5gTfaE1l9-AeuNHHYQesV2qBt5cvq1mwKKsWOS3FzDyBDkTNzwuqOJhaGZdi_bsAXreKDKQcmiz1wxd6Ctjq7K1_EETS0I4a-X21RczxTHuks-uRz-oMkmL_S2Zfv5JuRUwZmj_2Q" />
+            <div class="badge-produk-atas">
+              <span class="badge-label-produk">Baru</span>
+            </div>
+            <button class="tombol-wishlist-produk" type="button">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <div class="overlay-quick-view">
+              <button class="tombol-quick-view" type="button" onclick="bukaQuickView()">
+                <span class="material-symbols-outlined ikon-kecil">visibility</span>
+                Quick View
+              </button>
+            </div>
+          </div>
+          <div class="info-produk-katalog">
+            <div class="baris-kategori-rating">
+              <span class="kategori-produk">Masker Rambut</span>
+              <div class="rating-produk">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating">4.8</span>
+                <span class="jumlah-ulasan">(310)</span>
+              </div>
+            </div>
+            <h3 class="nama-produk-katalog">Keratin Infused Deep Scalp Mask</h3>
+            <p class="deskripsi-produk-katalog">
+              Memperbaiki kutikula rambut rusak akibat styling panas dan pewarnaan intensif.
+            </p>
+          </div>
+          <div class="footer-produk-katalog">
+            <div class="blok-harga-produk">
+              <span class="harga-produk-utama">Rp152.000</span>
+            </div>
+            <button class="tombol-beli-langsung" type="button">
+              <span class="material-symbols-outlined ikon-kecil">add_shopping_cart</span>
+              Beli Langsung
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination-katalog">
+        <span class="teks-pagination">Menampilkan halaman 1 dari 6 (48 produk)</span>
+        <div class="grup-tombol-pagination">
+          <button class="tombol-pagination" disabled type="button">
+            <span class="material-symbols-outlined">chevron_left</span>
+          </button>
+          <button class="tombol-pagination aktif" type="button">1</button>
+          <button class="tombol-pagination" type="button">2</button>
+          <button class="tombol-pagination" type="button">3</button>
+          <span class="teks-titik-pagination">...</span>
+          <button class="tombol-pagination" type="button">6</button>
+          <button class="tombol-pagination" type="button">
+            <span class="material-symbols-outlined">chevron_right</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick View Modal -->
+    <div class="modal-quick-view" id="modal-quick-view">
+      <div class="overlay-modal" onclick="tutupQuickView()"></div>
+      <div class="isi-modal-quick-view">
+        <button class="tombol-tutup-modal" onclick="tutupQuickView()" type="button">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+
+        <div class="grid-modal-quick-view">
+          <div class="gambar-quick-view">
+            <img class="gambar-produk-quick-view" alt="Botanical Radiance C-Barrier Elixir"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkoQuVT7QWncJNVfy2DWnicMO114TjIYQ0YOR5rWvA2pSE6lYWcX3aTOJSdThc2btfLyT72TIAD-GdXkK-5aPqxRaqN-hbxQ7m5svjYM0oHdaGBXxjGQwDSKU_t6Ewp-_DRkDQXKmdrpPmaoWXYoFqnRNqhKZf9xFvVPPuxS-R_C48-7bScIiVIK8vN1dg79XWrQvWSE9N-cvZJA25nMAfDcPlfQ_zYoXXt_xgRk6ciGMZSp6Oxdt9IQ" />
+            <span class="badge-label-produk absolut-kiri-atas">Bestseller</span>
+          </div>
+
+          <div class="info-quick-view">
+            <div>
+              <div class="baris-rating-modal">
+                <span class="material-symbols-outlined ikon-bintang-terisi">star</span>
+                <span class="nilai-rating-modal">4.9</span>
+                <span class="jumlah-ulasan-modal">(1.240 Ulasan Terverifikasi)</span>
+              </div>
+              <h3 class="judul-modal">Botanical Radiance C-Barrier Elixir</h3>
+              <span class="sku-modal">SKU: FOL-SKN-2026-08</span>
+            </div>
+
+            <div class="baris-harga-modal">
+              <span class="harga-modal">Rp168.000</span>
+              <span class="harga-coret-modal">Rp210.000</span>
+              <span class="badge-hemat-modal">Hemat 20%</span>
+            </div>
+
+            <p class="deskripsi-modal">
+              Serum inovatif yang memadukan kebaikan 10% Ethyl Ascorbic Acid murni dan Complex 5X Ceramide
+              untuk memulihkan kecerahan kulit tanpa memicu iritasi barier. Cocok untuk semua tipe kulit.
+            </p>
+
+            <div class="kotak-sertifikasi-modal">
+              <div class="baris-sertifikasi-modal">
+                <span class="material-symbols-outlined ikon-verified-modal">verified</span>
+                <div class="teks-sertifikasi-modal">
+                  <span class="judul-sertifikasi">BPOM NA18241900124</span>
+                  <span class="sub-sertifikasi">Sertifikasi Halal MUI ID00310001</span>
+                </div>
+              </div>
+              <span class="badge-stok-modal">Stok: 24 item</span>
+            </div>
+
+            <div class="baris-aksi-modal">
+              <div class="pengatur-jumlah">
+                <button class="tombol-jumlah" type="button">
+                  <span class="material-symbols-outlined ikon-kecil">remove</span>
+                </button>
+                <span class="nilai-jumlah">1</span>
+                <button class="tombol-jumlah" type="button">
+                  <span class="material-symbols-outlined ikon-kecil">add</span>
+                </button>
+              </div>
+              <button class="tombol-tambah-keranjang-modal" type="button">
+                <span class="material-symbols-outlined ikon-kecil">shopping_bag</span>
+                Tambahkan ke Keranjang
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="isi-footer">
+      <div class="grid-footer">
+        <div class="kolom-footer-brand">
+          <div class="baris-brand-footer">
+            <span class="nama-brand-footer">FOLORRA</span>
+            <span class="badge-est-footer">Est. 2026</span>
+          </div>
+          <p class="deskripsi-footer">
+            Kurasi kecantikan holistik dalam satu naungan. Menggabungkan kemurnian botani,
+            sains dermatologis, dan pengalaman multisensori yang inklusif.
+          </p>
+          <div class="baris-badge-footer">
+            <div class="badge-sertifikat">
+              <span class="material-symbols-outlined ikon-badge">verified</span>
+              <span class="teks-badge">BPOM Terverifikasi</span>
+            </div>
+            <div class="badge-sertifikat">
+              <span class="material-symbols-outlined ikon-badge warna-utama">check_circle</span>
+              <span class="teks-badge">100% Halal</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="kolom-footer-link">
+          <h3 class="judul-kolom-footer">Kategori</h3>
+          <ul class="daftar-footer">
+            <li><a href="#">Skincare Essentials</a></li>
+            <li><a href="#">Hair Care &amp; Scalp</a></li>
+            <li><a href="#">Body Care &amp; Ritual</a></li>
+            <li><a href="#">Editorial Makeup</a></li>
+          </ul>
+        </div>
+
+        <div class="kolom-footer-link lebar-lebih">
+          <h3 class="judul-kolom-footer">Layanan Pelanggan</h3>
+          <ul class="daftar-footer">
+            <li><a href="#">Lacak Status Pesanan</a></li>
+            <li><a href="#">Kebijakan Garansi &amp; Retur</a></li>
+            <li><a href="#">Pertanyaan Umum (FAQ)</a></li>
+            <li><a href="#">Konsultasi CS WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div class="kolom-footer-newsletter">
+          <h3 class="judul-kolom-footer">Buletin Kecantikan</h3>
+          <p class="deskripsi-newsletter">
+            Dapatkan akses privat ke peluncuran koleksi baru dan wawasan kecantikan kurasi editor.
+          </p>
+          <form class="form-newsletter">
+            <div class="pembungkus-input-newsletter">
+              <input class="input-newsletter" placeholder="Alamat email Anda..." type="email" />
+              <button class="tombol-newsletter" type="button">
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+            <span class="catatan-newsletter">Privasi terjamin. Bebas berhenti berlangganan kapan saja.</span>
+          </form>
+        </div>
+      </div>
+
+      <div class="baris-bawah-footer">
+        <p class="copyright">© 2026 Folorra (PT Folorra Estetika Indonesia). All rights reserved.</p>
+        <div class="grup-tautan-footer">
+          <a href="#">Syarat &amp; Ketentuan</a>
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Integritas Bahan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function bukaQuickView() {
+      document.getElementById('modal-quick-view').classList.add('aktif');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function tutupQuickView() {
+      document.getElementById('modal-quick-view').classList.remove('aktif');
+      document.body.style.overflow = '';
+    }
+  </script>
+</body>
+</html>
